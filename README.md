@@ -314,6 +314,7 @@ Refer to [awesome](https://github.com/sindresorhus/awesome#readme), a curated li
 - [thefuck](https://github.com/nvbn/thefuck) - Magnificent app which corrects your previous console command.
 - [kafkactl](https://github.com/deviceinsight/kafkactl) - Command Line Tool for managing Apache Kafka
 - [hostctl](https://github.com/guumaster/hostctl) - Your dev tool to manage /etc/hosts like a pro!
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ### Finder
 - [croc](https://github.com/schollz/croc) - Easily and securely send things from one computer to another 🐊 📦
